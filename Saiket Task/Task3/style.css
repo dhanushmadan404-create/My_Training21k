@@ -1,0 +1,35 @@
+.QuestionContainer{
+    width: 400px;
+    height: 440px;
+    border-radius: 20px;
+    margin: auto;
+    background:wheat;
+    text-align: center;
+    padding: 10px;
+}
+.OptionContainer{
+    text-align:start ;
+ 
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.FormContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.FormContainer input{
+    width: 20px;
+    height: 20px;
+}
+.FormContainer button{
+    width: 200px;
+    height: 40px;
+    text-align: center;
+   background: #116b8f;
+background: linear-gradient(272deg,rgba(17, 107, 143, 1) 0%, rgba(7, 115, 174, 1) 0%, rgba(11, 101, 153, 1) 17%, rgba(125, 199, 245, 1) 100%);
+    color: white;
+    border-radius: 10px;
+}
